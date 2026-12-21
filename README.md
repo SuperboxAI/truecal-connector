@@ -39,6 +39,10 @@ In Claude Code, add the remote HTTP MCP server and sign in:
 claude mcp add --transport http truecal https://app.truecal.com/mcp
 ```
 
+## Nutrition Data Attribution
+
+TrueCal uses nutrition reference data from USDA FoodData Central, FatSecret, and [Open Food Facts](https://world.openfoodfacts.org), used under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/).
+
 ## Links
 
 - Website: https://truecal.com
