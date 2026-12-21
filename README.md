@@ -6,6 +6,13 @@ Have a recipe in your chat? Tell TrueCal how many servings the recipe made and h
 
 You can also ask to see today's calories and meals, search past meals, save a meal under a name, log water and weight, and set or change a calorie goal. In the chat, TrueCal works from text.
 
+## What TrueCal tools can do in your account
+
+- **Read and export:** view today's calories and macros, inspect meals and meal history, read hydration and weight logs, view saved meal templates, check profile/preferences/calorie targets/weekly trends, and export your tracking data.
+- **Create and edit:** create a TrueCal account during initial connection, log meals (single, structured, or batch), copy or move meals across days, edit or restore meal entries, manage food-correction rules, log and edit hydration and weight entries, save and update meal templates, calculate TDEE, and update your calorie goal and preferences.
+- **Delete and archive:** delete hydration entries, delete weight entries, edit or remove items in meals, and archive saved meal templates when you ask the assistant to remove them.
+- **No external sending or billing:** TrueCal MCP tools never send emails or messages, never publish public content, and never process payments or change billing.
+
 ## Free vs TrueCal Pro
 
 Saving calories you already know and viewing your daily calorie totals are free. TrueCal Pro adds AI meal estimates, protein, carbs, fat, fiber, sugar, sodium, caffeine, and saturated fat where recorded, and lets you log a saved meal again by name.
